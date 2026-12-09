@@ -51,8 +51,8 @@ public class Candy implements Comparable<Candy> {
     }
     
     
-}
-public String toString(){
+    }
+    public String toString(){
         return String.format("%s ($%.2f) - %d lbs in stock", name, pricePerPound, stockPounds);
     }
 }
