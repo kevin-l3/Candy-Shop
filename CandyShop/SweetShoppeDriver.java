@@ -28,5 +28,7 @@ public class SweetShoppeDriver {
         
         CandyInventory.selectionSort(shopBin);
         CandyInventory.printInventory(shopBin);
+        System.out.println("Index of Skittles " + CandyInventory.binarySearch(shopBin, new Candy("Skittles", 4.50, 25)));
+        System.out.println("Index of Fake " +  CandyInventory.binarySearch(shopBin, new Candy("Fake", 450, 35)));
     }
 }

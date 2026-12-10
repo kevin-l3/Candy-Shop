@@ -30,7 +30,7 @@ public class CandyInventory
         return -1;
     }
         
-    public static void selectionSort(Candy[] bin) { //needs fixing, if price is same sort alphabeticlaly
+    public static void selectionSort(Candy[] bin) { 
         for (int i=0; i<bin.length-1; i++){
             int minIndex = i;
             
@@ -38,8 +38,11 @@ public class CandyInventory
             
             for (int j = i+1; j<bin.length; j++){
                 if (bin[j].compareTo(bin[minIndex]) < 0){
+                    
                     minIndex = j;
                 }
+                
+                
             }
             
             // swap the found minimum into position i
@@ -56,13 +59,13 @@ public class CandyInventory
         while (low<=high){
             int middle = (low+high)/2;
             
-            if (bin[middle] == target){
+            if (bin[middle].compareTo(target)==0){
                 return middle;
             }
             else if (bin[middle].compareTo(target) < 0)
-                high = middle -1; // eliminate upper
+                low = middle +1; // eliminate upper
             else if (bin[middle].compareTo(target) > 0)
-                low=middle+1;
+                high=middle-1;
         }
         return -1;
     }

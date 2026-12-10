@@ -43,11 +43,7 @@ public class Candy implements Comparable<Candy> {
             return 1;
         }
         else {
-            if ((this.name).compareTo(other.name)==-1){
-                return 1;
-            }
-            else
-                return -1;
+            return this.name.compareTo(other.name);
     }
     
     
